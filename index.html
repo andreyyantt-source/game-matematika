@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Kodok Matematika</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-wrapper">
+        <div class="header">
+            <h1>🐸 Kodok Cerdik 🐸</h1>
+            <p>Selesaikan soal matematika agar kodok melompat!</p>
+        </div>
+
+        <div class="game-area">
+            <!-- Kolam -->
+            <div class="pond" id="pond">
+                <!-- Batu-batu (Soal) -->
+                <!-- Batu 1 (Start) -->
+                <div class="stone" style="left: 10%;">Start</div>
+                <!-- Batu 2 -->
+                <div class="stone" style="left: 25%;"></div>
+                <!-- Batu 3 -->
+                <div class="stone" style="left: 40%;"></div>
+                <!-- Batu 4 -->
+                <div class="stone" style="left: 55%;"></div>
+                <!-- Batu 5 -->
+                <div class="stone" style="left: 70%;"></div>
+                <!-- Batu 6 (Tujuan) -->
+                <div class="stone" style="left: 85%;">Finish</div>
+
+                <!-- Kodok -->
+                <div class="frog" id="frog">🐸</div>
+            </div>
+        </div>
+
+        <!-- Panel Soal -->
+        <div class="question-box">
+            <h2>Soal: <span id="question-text">Memuat...</span></h2>
+            <input type="number" id="user-answer" placeholder="Ketik jawaban..." autocomplete="off">
+            <button onclick="checkAnswer()" id="btn-submit">Lompat!</button>
+            <p id="feedback-msg">Mari belajar math!</p>
+        </div>
+
+        <div class="score-board">
+            Skor: <span id="score">0</span> | Level: <span id="level">1</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
